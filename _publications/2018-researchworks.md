@@ -22,4 +22,12 @@ citation: #'Your Name, You. (2015). &quot;Paper Title Number 3.&quot; <i>Journal
 
 6. Junxiang Yang, Soobin Kwak, Seokjun Ham, Youngjin Hwang, Hyundong Kim, Juho Ma, Junseok Kim*, A multigrid solver for the Allen–Cahn equation on a virtual cubic surface, Applied Numerical Mathematics, Vol. 228, 71-96, 2026. JCR Q1 top 15%
 
-7. Zecheng Qiu, Yutong Wu, Junxiang Yang*, Phase-field modeling and simulation of two- and three-dimensional curvature-dependent tissue growth on surfaces, Physica D: Nonlinear Phemonena, Vol. 497, 135345, 2026. JCR Q1 top 10%
+7. Zecheng Qiu, Yutong Wu, Junxiang Yang*, Phase-field modeling and simulation of two- and three-dimensional curvature-dependent tissue growth on surfaces, Physica D: Nonlinear Phenomena, Vol. 497, 135345, 2026. JCR Q1 top 10%
+
+8. Dongting Cai, Junxiang Yang*, A stabilized BDF2 scheme for an Allen–Cahn-type inpainting model with fidelity constraint, Communications in Nonlinear Science and Numerical Simulation, Vol. 163, 110797, 2026. JCR Q1 top 10%
+
+9. Jingwen Wu, Junxiang Yang*, Axisymmetric simulation of the two-phase fluids in contact with solids, Computer Physics Communications, Vol. 330, 110454, 2027. JCR Q1 top 10%
+
+10. Jingwen Wu, Junxiang Yang*, A thermodynamically consistent phase-field model and energy-stable method for activated solute transport in binary incompressible heat-conductive fluids, Physica D:  Nonlinear Phenomena, Vol. 500, 135493, 2027. JCR Q1 top 10%
+
+11. Jingwen Wu, Junxiang Yang*, Highly efficient, decoupled and unconditionally consistent energy-stable numerical method for the hydrodynamically-coupled anisotropic phase-field crystal model, Computers & Mathematics with Applications, Vol. 226, 374-401, 2027. JCR Q1 top 10%
